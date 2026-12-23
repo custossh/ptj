@@ -1,3 +1,3 @@
 # Journey
-VulnHub boxes popped: 2
-Pops in total: 6
+VulnHub boxes popped: 3
+Pops in total: 7

@@ -3,8 +3,6 @@
 A personal red-team learning log and toolkit — scripts, notes, and a running
 tally of boxes rooted while learning offensive security from scratch.
 
-> `custos` — Latin, "guardian." Learning to break in, to understand how to keep things shut.
-
 ## Journey
 - **VulnHub boxes popped:** 3
 - **Total pops:** 7

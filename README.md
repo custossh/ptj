@@ -4,8 +4,8 @@ A personal red-team learning log and toolkit — scripts, notes, and a running
 tally of boxes rooted while learning offensive security from scratch.
 
 ## Journey
-- **VulnHub boxes popped:** 3
-- **Total pops:** 7
+- **VulnHub boxes popped:** 4
+- **Total pops:** 8
 
 Latest: **Mr. Robot** — WordPress user-oracle → reverse shell → SUID nmap → root.
 
@@ -16,8 +16,10 @@ Latest: **Mr. Robot** — WordPress user-oracle → reverse shell → SUID nmap 
 ## Boxes
 | Box | Difficulty | Keys / flags | Writeup |
 |-----|-----------|--------------|---------|
+| Basic Pentesting 1 | easy | root | |
 | Basic Pentesting 2 | easy | root | [notes](#) |
 | Mr. Robot | medium | 3/3 | [notes](#) |
+| Kioptrix 1 | easy | root | |
 
 ## Disclaimer
 Everything here targets machines I own or am explicitly authorized to test
